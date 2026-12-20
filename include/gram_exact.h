@@ -4,7 +4,7 @@
 #ifdef __cplusplus
 extern "C" {
 #endif
-/* Leonard van Hemert. MIT licensed; see LICENSES/.
+/* Leonard van Hemert. MITNC-1.0 licensed; see LICENSES/.
  * Exact real Gram matrix lower triangle for row-major binary64 input.
  * A and G must be disjoint, valid allocated array objects; strides in doubles.
  * Every call validates A[i,k]=2^scale_exp X[i,k], integral |X| <=

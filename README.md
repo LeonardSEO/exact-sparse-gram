@@ -176,7 +176,7 @@ pdflatex -interaction=nonstopmode -halt-on-error paper.tex
 ```
 
 Use [CITATION.cff](CITATION.cff) to cite version 1.0.0. Source code, scripts and Lean
-proofs are [MIT licensed](LICENSE). The paper, documentation and data are licensed
+proofs are [MITNC-1.0 licensed](LICENSE). The paper, documentation and data are licensed
 under [Creative Commons Attribution 4.0](LICENSES/CC-BY-4.0.txt). External dependencies
 retain their own licenses and are fetched separately. See [license scope](LICENSES/README.md).
 
@@ -190,3 +190,5 @@ including the paper, Lean project, implementation and evidence.
 The concept DOI is `10.5281/zenodo.23475919`; use the version DOI above to cite this release.
 These DOI and publication receipts were added after publication; the frozen tag
 and archived files remain unchanged. [Publication verification](docs/PUBLICATION.md).
+
+**License history.** The current branch uses MITNC-1.0 for original code and Lean sources. The archived v1.0.0 release, its citation metadata and its paper describe the original MIT grant. The CC BY 4.0 terms for the paper and data are unchanged.

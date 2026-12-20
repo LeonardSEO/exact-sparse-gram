@@ -1,7 +1,7 @@
 # Source, data and validation provenance
 
 Leonard van Hemert confirmed authorship and licensing for the project-local code
-(MIT) and retained data (CC BY 4.0). No external repository, third-party source,
+(MIT in v1.0.0, MITNC-1.0 on the current branch) and retained data (CC BY 4.0). No external repository, third-party source,
 FHE work, deletion work, flip-track code, cache, or historical executable is
 included in this focused artifact. The code retains original comments; source
 attribution and a byte-level copy mapping are in

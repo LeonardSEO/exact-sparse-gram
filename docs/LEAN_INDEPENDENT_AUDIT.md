@@ -1,7 +1,7 @@
 # Independent Lean assurance audit
 
 Audit date: 19 October 2026. Author of the mathematical artifact: Leonard van
-Hemert. License: MIT.
+Hemert. License: MITNC-1.0.
 
 ## Verdict and scope
 

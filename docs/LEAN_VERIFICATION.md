@@ -1,6 +1,6 @@
 # Lean verification
 
-Author: Leonard van Hemert. License: MIT.
+Author: Leonard van Hemert. License: MITNC-1.0.
 
 The delivered project builds with Lean **4.24.0**, compiler commit
 `797c613eb9b6d4ec95db23e3e00af9ac6657f24b`, and mathlib revision
